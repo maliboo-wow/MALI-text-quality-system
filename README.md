@@ -143,23 +143,23 @@ python -m pytest
 
 ```
 ├── dictionary/
-│   ├── good_words.py          # quality vocabulary, 6 weighted categories
-│   ├── bad_words.py           # filler, noise, slang, spam, profanity
-│   └── stop_words.py          # Ukrainian stop words
-├── docs/                      # images for this README
+│   ├── good_words.py              # quality vocabulary, 6 weighted categories
+│   ├── bad_words.py               # filler, noise, slang, spam, profanity
+│   └── stop_words.py              # Ukrainian stop words
+├── docs/                          # images for this README
 └── text-quality-system/
-    ├── app.py                 # Streamlit interface
-    ├── config.py              # weights, thresholds, metric parameters
-    ├── analysis/              # pipeline, normalization, Q calculation
-    ├── metrics/               # one module per metric
+    ├── app.py                     # Streamlit interface
+    ├── config.py                  # weights, thresholds, metric parameters
+    ├── analysis/                  # pipeline, normalization, Q calculation
+    ├── metrics/                   # one module per metric
     ├── preprocessing/
-    │   ├── cleaner.py         # HTML, URL and whitespace cleanup
-    │   ├── tokenizer.py       # words, sentences, paragraphs, syllables
-    │   ├── lemmatizer.py      # pymorphy3 lemmatization with caching
-    │   ├── dictionary_index.py# lemma, exact-form and phrase matching
-    │   └── file_loader.py     # .txt / .docx loading
-    ├── database/              # SQLite history of analyses
-    └── tests/                 # pytest suite + sample texts
+    │   ├── cleaner.py             # HTML, URL and whitespace cleanup
+    │   ├── tokenizer.py           # words, sentences, paragraphs, syllables
+    │   ├── lemmatizer.py          # pymorphy3 lemmatization with caching
+    │   ├── dictionary_index.py    # lemma, exact-form and phrase matching
+    │   └── file_loader.py         # .txt / .docx loading
+    ├── database/                  # SQLite history of analyses
+    └── tests/                     # pytest suite + sample texts
 ```
 
 ## Limitations and ideas
